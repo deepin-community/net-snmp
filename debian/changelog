@@ -1,3 +1,11 @@
+net-snmp (5.9.4+dfsg-2+deb13u1deepin4) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-138295 (medium) - snmpd: VACM: Fix out-of-bounds
+    reads and integer overflows   Upstream: https://github.com/net-
+    snmp/net-snmp/commit/e96e212a101d4c4beb51cf7cd7d89f1e342f9eed
+
+ -- deepin-ci-robot <packages@deepin.org>  Mon, 30 Nov 2026 06:17:35 +0800
+
 net-snmp (5.9.4+dfsg-2+deb13u1deepin3) unstable; urgency=medium
 
   * fix(cve): CVE-2026-89147 (high) - snmpd: SMUX: Make accepted peer
